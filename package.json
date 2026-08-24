@@ -16,7 +16,10 @@
 	},
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/imaginepdf/n8n-nodes-imaginepdf.git"
+		"url": "git+https://github.com/imaginepdf/n8n-nodes-imaginepdf.git"
+	},
+	"publishConfig": {
+		"access": "public"
 	},
 	"scripts": {
 		"build": "n8n-node build",
