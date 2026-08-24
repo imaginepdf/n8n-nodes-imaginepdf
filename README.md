@@ -31,7 +31,8 @@ nodes can also be enabled on Cloud per your plan.)
 ImaginePDF uses a workspace **API key** (`X-API-Key`); the workspace is resolved
 from the key.
 
-1. Sign in at [imaginepdf.com](https://imaginepdf.com) → **Settings → API Keys**.
+1. Sign in at [imaginepdf.com](https://imaginepdf.com) → **Settings → API Keys**
+   (setup details: [docs.imaginepdf.com/api/authentication](https://docs.imaginepdf.com/api/authentication)).
 2. Create a key (starts with `pc_live_`) and copy it (shown once).
 3. In n8n, create an **ImaginePDF API** credential and paste the key. n8n verifies
    it with a lightweight `GET /designs?limit=1`.
@@ -62,6 +63,15 @@ npm run dev      # run a local n8n with this node linked, for live testing
 
 Then create the credential, build a workflow, and run the node against a real
 design to confirm the binary PDF output.
+
+To test the published tarball as a real user would (rather than the linked dev
+build), install it into a clean n8n instance:
+
+```bash
+N8N_USER_FOLDER=~/.n8n-verify npx n8n
+```
+
+Then **Settings → Community Nodes → Install** → `n8n-nodes-imaginepdf`.
 
 ## Publishing
 

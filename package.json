@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-imaginepdf",
-	"version": "0.1.2",
+	"version": "0.1.3",
 	"description": "n8n community node to generate PDFs from your ImaginePDF designs.",
 	"license": "MIT",
 	"homepage": "https://imaginepdf.com",
