@@ -1,0 +1,50 @@
+{
+	"name": "n8n-nodes-imaginepdf",
+	"version": "0.1.0",
+	"description": "n8n community node to generate PDFs from your ImaginePDF designs.",
+	"license": "MIT",
+	"homepage": "https://imaginepdf.com",
+	"keywords": [
+		"n8n-community-node-package",
+		"imaginepdf",
+		"pdf",
+		"pdf-generation"
+	],
+	"author": {
+		"name": "ImaginePDF",
+		"email": "contact@imaginepdf.com"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/imaginepdf/n8n-nodes-imaginepdf.git"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/ImaginePdfApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/ImaginePdf/ImaginePdf.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "*",
+		"eslint": "9.29.0",
+		"typescript": "5.9.3"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}
