@@ -16,7 +16,7 @@ export class ImaginePdfApi implements ICredentialType {
 		dark: 'file:../nodes/ImaginePdf/imaginePdf.dark.svg',
 	};
 
-	documentationUrl = 'https://imaginepdf.com';
+	documentationUrl = 'https://docs.imaginepdf.com/api/authentication';
 
 	properties: INodeProperties[] = [
 		{
