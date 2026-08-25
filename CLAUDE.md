@@ -5,7 +5,7 @@ n8n community-node integration for **ImaginePDF**. Sibling to `imaginepdf-zapier
 API, different host platform. User-facing brand is always **ImaginePDF**.
 
 It is a thin caller: all rendering, credit accounting, and design logic live in
-`pdfcanva-api`. This is a **TypeScript npm package** (credential class + node
+the ImaginePDF API. This is a **TypeScript npm package** (credential class + node
 class) compiled to `dist/` and published as `n8n-nodes-imaginepdf` (the
 `n8n-nodes-` prefix + the `n8n-community-node-package` keyword are required for
 n8n to recognize it — so the folder name matches the package name, not the
@@ -61,10 +61,8 @@ respects `continueOnFail()`.
 
 A `fixedCollection` with `multipleValues: true` of `{key, value}` rows, collapsed
 into the `data` object. Keyed by the **variable name** bound in the design — same
-contract the plugin / Zapier / Make / Pipedream use, and the shared service runs
-it through `nestDynamicValues`
-(`pdfcanva-api/src/services/generation/generationService.ts`). Image values must
-be `uploads:<id>` / `assets:<id>` refs — never inline `data:` bytes.
+contract the plugin / Zapier / Make / Pipedream use, and the shared service
+nests it server-side. Image values must be `uploads:<id>` / `assets:<id>` refs — never inline `data:` bytes.
 
 ## n8n community-lint gotchas (caught real issues — keep them green)
 
